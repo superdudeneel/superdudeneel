@@ -1,93 +1,77 @@
-<h1 align="center">Hi 👋, I'm Neel Sane</h1>
-
-<h3 align="center">
-Pre-Final Year Student at IIT Roorkee · AI/ML Enthusiast · Builder
-</h3>
+<h1 align="center">Hi, I'm Neel Sane 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence+%F0%9F%A4%96;Building+Machine+Learning+Systems+%F0%9F%A7%A0;Experimenting+with+Agentic+AI+%F0%9F%A4%96;Developing+AI-Powered+Applications+%F0%9F%9A%80;Always+Learning+%26+Building+%F0%9F%94%A5" alt="Typing SVG" />
+  <strong>Machine Learning · AI Agents · Software Engineering</strong><br>
+  Pre-final year B.Tech student at IIT Roorkee
 </p>
 
 <p align="center">
-  <a href="https://github.com/superdudeneel">
-    <img src="https://img.shields.io/badge/GitHub-superdudeneel-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/neelsane">
-    <img src="https://img.shields.io/badge/LinkedIn-Neel%20Sane-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/neelsane/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/superdudeneel?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="#selected-projects">Selected projects</a>
 </p>
+
+### About me
+
+I study Production and Industrial Engineering at **IIT Roorkee**. I build tools that help developers understand and edit unfamiliar codebases.
+
+- **Building** [Sidekick](https://github.com/superdudeneel/sidekick), a coding agent that runs in the terminal.
+- **Exploring** how agents choose what to remember and when to ask for approval.
+- **Working with** multilingual embeddings, retrieval-augmented generation and LLM fine-tuning.
+
+### Skills & tools
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-24292F?style=flat-square&logo=python&logoColor=91C9FF)
+![C++](https://img.shields.io/badge/C%2B%2B-24292F?style=flat-square&logo=cplusplus&logoColor=91C9FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-24292F?style=flat-square&logo=javascript&logoColor=91C9FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-24292F?style=flat-square&logo=typescript&logoColor=91C9FF)
+![SQL](https://img.shields.io/badge/SQL-24292F?style=flat-square)
+
+**Machine learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-24292F?style=flat-square&logo=pytorch&logoColor=91C9FF)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-24292F?style=flat-square&logo=tensorflow&logoColor=91C9FF)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-24292F?style=flat-square&logo=scikitlearn&logoColor=91C9FF)
+![Transformers](https://img.shields.io/badge/Transformers-24292F?style=flat-square&logo=huggingface&logoColor=91C9FF)
+![NumPy](https://img.shields.io/badge/NumPy-24292F?style=flat-square&logo=numpy&logoColor=91C9FF)
+![pandas](https://img.shields.io/badge/pandas-24292F?style=flat-square&logo=pandas&logoColor=91C9FF)
+
+**Agents & retrieval**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-24292F?style=flat-square&logo=langgraph&logoColor=91C9FF)
+![LangChain](https://img.shields.io/badge/LangChain-24292F?style=flat-square&logo=langchain&logoColor=91C9FF)
+![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-24292F?style=flat-square&logo=huggingface&logoColor=91C9FF)
+![FAISS](https://img.shields.io/badge/FAISS-24292F?style=flat-square)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-24292F?style=flat-square)
+![BM25](https://img.shields.io/badge/BM25-24292F?style=flat-square)
+
+**Web & databases**
+
+![React](https://img.shields.io/badge/React-24292F?style=flat-square&logo=react&logoColor=91C9FF)
+![Node.js](https://img.shields.io/badge/Node.js-24292F?style=flat-square&logo=nodedotjs&logoColor=91C9FF)
+![Express](https://img.shields.io/badge/Express-24292F?style=flat-square&logo=express&logoColor=91C9FF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=91C9FF)
+![MySQL](https://img.shields.io/badge/MySQL-24292F?style=flat-square&logo=mysql&logoColor=91C9FF)
+![MongoDB](https://img.shields.io/badge/MongoDB-24292F?style=flat-square&logo=mongodb&logoColor=91C9FF)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-24292F?style=flat-square&logo=docker&logoColor=91C9FF)
+![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=91C9FF)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292F?style=flat-square&logo=githubactions&logoColor=91C9FF)
+![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=91C9FF)
+![VS Code](https://img.shields.io/badge/VS%20Code-24292F?style=flat-square)
+
+### Selected projects
+
+| Project | What I built |
+| --- | --- |
+| [**Sidekick**](https://github.com/superdudeneel/sidekick) | A command-line agent that searches files, runs shell commands and delegates tasks to subagents. |
+| [**RepoRAG**](https://github.com/superdudeneel/RepoRAG) | A codebase Q&A tool that splits code along syntax boundaries and combines BM25 with embeddings to retrieve relevant snippets. |
+| [**IEEE-CIS Fraud Detection**](https://github.com/superdudeneel/fraud-detection-ieee-cis) | A pipeline that compares four models across 590,000 transactions, training on earlier transactions and evaluating on later ones. |
 
 ---
 
-### 🚀 About Me
-
-* 🎓 Pre-Final Year Student at **IIT Roorkee**
-* 🤖 Interested in **Artificial Intelligence, Machine Learning & Deep Learning**
-* 🧠 Exploring **Generative AI, LLMs, RAG & Agentic AI**
-* 🌐 Building **AI-powered Web Applications**
-* 🔬 Interested in applying AI to real-world problems
-* 💻 Enjoy building systems that combine **ML + Software Engineering**
-* 📸 Photography enthusiast outside of tech
-
----
-
-### 🧠 Interests
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Artificial%20Intelligence-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-FF6F00?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-000000?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-2E9EF7?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Agentic%20AI-5C2D91?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Web%20Development-1572B6?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
-
----
-
-### 🛠️ Tech Stack
-
-#### 👨‍💻 Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,javascript,typescript,sql" />
-</p>
-
-#### 🤖 AI / Machine Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Sentence%20Transformers-FFCC00?style=for-the-badge&logoColor=black"/>
-</p>
-
-#### 🗄️ Data & Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,mysql,postgres,mongodb" />
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/ChromaDB-FF6B6B?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/BM25-2E9EF7?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logoColor=white"/>
-</p>
-
-#### 🌐 Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,nodejs,express" />
-</p>
-
-#### ⚙️ Tools & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,linux,vscode" />
-</p
+📷 Outside of tech, I’m part of the Photography Section at IIT Roorkee.
